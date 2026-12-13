@@ -1,7 +1,13 @@
-node_modules
+﻿node_modules
 playwright-report
 test-results
 blob-report
 coverage
 dist
 package-lock.json
+# Vendored Copilot customizations: canonical copies live in how-i-build-apps and are
+# validated there (skills in both locations, agent frontmatter, mirror parity).
+.github/skills/
+.github/agents/
+.agents/skills/
+
