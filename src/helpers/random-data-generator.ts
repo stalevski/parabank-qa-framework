@@ -5,17 +5,8 @@
  * tests need. Nothing here should ever depend on a specific seeded state.
  */
 export class RandomDataGenerator {
-  private static readonly firstNames = ['Luke', 'Leia', 'Han', 'Lando', 'Obi', 'Padme', 'Anakin', 'Mace'];
-  private static readonly lastNames = [
-    'Skywalker',
-    'Organa',
-    'Solo',
-    'Calrissian',
-    'Kenobi',
-    'Amidala',
-    'Windu',
-    'Tano',
-  ];
+  private static readonly firstNames = ['Avery', 'Rowan', 'Mira', 'Quinn', 'Sage', 'Emery', 'Wren', 'Noel'];
+  private static readonly lastNames = ['Hale', 'Sterling', 'Vance', 'Mercer', 'Thorne', 'Lowe', 'Fairfax', 'Quill'];
   private static readonly streetNames = ['Oak Street', 'Maple Avenue', 'River Road', 'Sunset Lane', 'Hillcrest Drive'];
   private static readonly cities = ['Skopje', 'Belgrade', 'Vienna', 'Prague', 'Berlin', 'Amsterdam'];
   private static readonly states = ['CA', 'NY', 'TX', 'FL', 'WA', 'IL'];
