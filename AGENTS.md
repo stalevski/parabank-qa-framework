@@ -146,3 +146,8 @@ Read CI by the **`Run verdict` job**, not `gh run list`:
 A report full of 429/1015 or a 400 on `login/john/demo` is the vendor; a locator
 timeout on a page that rendered is a test defect. Never fix either by skipping or
 deleting a test. Detail: `docs/verification.md`.
+
+## Commit messages
+
+- Never add a `Co-authored-by: Copilot` (or any AI co-author) trailer to a commit message -
+  owner rule (2026-12-20). A global `commit-msg` hook rejects it.
